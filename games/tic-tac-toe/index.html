@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe | GameZone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+
+    <a href="../../index.html" class="back-btn">← Back to GameZone</a>
+
+    <h1>❌ Tic Tac Toe ⭕</h1>
+    <p class="subtitle">Choose your game mode!</p>
+
+    <!-- Mode Selection -->
+    <div id="modeScreen">
+        <h2>Select Game Mode</h2>
+
+        <div class="mode-buttons">
+            <button class="mode-btn" onclick="startGame('computer')">
+                🤖 1 Player
+                <small>Play against Computer</small>
+            </button>
+
+            <button class="mode-btn" onclick="startGame('two')">
+                👥 2 Players
+                <small>Play with a Friend</small>
+            </button>
+        </div>
+    </div>
+
+    <!-- Game Screen -->
+    <div id="gameScreen" class="hidden">
+
+        <div class="scoreboard">
+            <div class="score">
+                <span id="labelX">Player X</span>
+                <strong id="scoreX">0</strong>
+            </div>
+
+            <div class="score">
+                <span id="labelO">Player O</span>
+                <strong id="scoreO">0</strong>
+            </div>
+        </div>
+
+        <h2 id="status">Player X's Turn</h2>
+
+        <div class="board">
+            <button class="cell" data-index="0"></button>
+            <button class="cell" data-index="1"></button>
+            <button class="cell" data-index="2"></button>
+            <button class="cell" data-index="3"></button>
+            <button class="cell" data-index="4"></button>
+            <button class="cell" data-index="5"></button>
+            <button class="cell" data-index="6"></button>
+            <button class="cell" data-index="7"></button>
+            <button class="cell" data-index="8"></button>
+        </div>
+
+        <button id="restartBtn" class="restart-btn">Restart Round</button>
+        <button id="modeBtn" class="reset-btn">Change Mode</button>
+
+    </div>
+
+    <p class="instructions">
+        Get three X or O symbols in a row to win!
+    </p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

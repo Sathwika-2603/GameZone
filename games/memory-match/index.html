@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memory Match | GameZone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="game-container">
+
+    <a href="../../index.html" class="back-btn">← Back to GameZone</a>
+
+    <h1>🧠 Memory Match</h1>
+    <p class="subtitle">Find all matching pairs!</p>
+
+    <h2>Select Difficulty</h2>
+
+    <div class="difficulty">
+        <button class="level-btn active" data-level="easy">Easy</button>
+        <button class="level-btn" data-level="medium">Medium</button>
+        <button class="level-btn" data-level="hard">Hard</button>
+    </div>
+
+    <div class="stats">
+        <div class="stat">
+            <span>Moves</span>
+            <strong id="moves">0</strong>
+        </div>
+
+        <div class="stat">
+            <span>Time</span>
+            <strong id="timer">00:00</strong>
+        </div>
+
+        <div class="stat">
+            <span>Pairs</span>
+            <strong id="pairs">0 / 4</strong>
+        </div>
+    </div>
+
+    <div id="gameBoard" class="game-board"></div>
+
+    <button id="restartBtn" class="restart-btn">
+        🔄 Restart Game
+    </button>
+
+    <div id="message" class="message">
+        Choose a difficulty and start playing!
+    </div>
+
+    <div id="winMessage" class="win-message hidden">
+        <h2>🎉 Congratulations!</h2>
+        <p>You matched all the cards!</p>
+        <p id="finalResult"></p>
+        <button id="playAgainBtn">Play Again</button>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
