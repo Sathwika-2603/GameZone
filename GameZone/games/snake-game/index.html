@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game | GameZone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <a href="../../index.html" class="back-link">
+            ← Back to GameZone
+        </a>
+
+        <h1>🐍 Snake Game</h1>
+
+        <p>Eat the food and grow your snake!</p>
+
+        <div class="score-board">
+            Score: <span id="score">0</span>
+        </div>
+
+        <!-- GAME BOARD -->
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+        <!-- START AND RESTART BUTTONS -->
+        <div class="controls">
+            <button id="startBtn">Start Game</button>
+            <button id="restartBtn">Restart</button>
+        </div>
+
+        <!-- KEYBOARD CONTROLS -->
+        <div class="keyboard-controls">
+            <p>Keyboard Controls</p>
+
+            <div>
+                <button onclick="changeDirection('UP')">⬆️</button>
+            </div>
+
+            <div>
+                <button onclick="changeDirection('LEFT')">⬅️</button>
+                <button onclick="changeDirection('DOWN')">⬇️</button>
+                <button onclick="changeDirection('RIGHT')">➡️</button>
+            </div>
+        </div>
+
+        <!-- MESSAGE -->
+        <p id="message">Press Start Game to play!</p>
+
+        <!-- INSTRUCTIONS -->
+        <p class="instructions">
+            Use arrow keys or swipe on the board to move the snake.
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
