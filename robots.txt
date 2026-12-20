@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sathwika-2603.github.io/GameZone/sitemap.xml
